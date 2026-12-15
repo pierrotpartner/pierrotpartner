@@ -7,7 +7,7 @@
 
 
 </summary> <a href="https://github.com/weepinglilies"><img src="https://i.postimg.cc/qvymmSk8/Untitled928-20261216002315.png" width="100"/> 
-<a href="https://rentry.co/med-bow"><img src="https://i.postimg.cc/2ShHHMzn/Untitled928-20261216002414.png" width="100" align=right/>
+<a href="https://github.com/med-bow"><img src="https://i.postimg.cc/2ShHHMzn/Untitled928-20261216002414.png" width="100" align=right/>
   
 <a href="https://medbow.atabook.org/"><img src="https://i.postimg.cc/3JtPHPmT/Untitled928-20261216013912.png" width="100" align=left/>
 <a href="https://medkiit.atabook.org/"><img src="https://i.postimg.cc/W1txpX6f/Untitled928-20261216013806.png " width="100" align=left/> 
